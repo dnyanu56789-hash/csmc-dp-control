@@ -1,7 +1,7 @@
 {
   "active": true,
-  "message": "Seva tatpurti band aahe. Krupaya nantar prayatna kara.",
-  "minVersion": 1,
-  "updateMessage": "Navin version aala aahe. Krupaya navin APK download kara.",
-  "updateUrl": ""
+  "message": "App is temporarily unavailable. Please try again later.",
+  "minVersion": 2,
+  "updateMessage": "New Update Available! Please click the button below to download the latest version of the app.",
+  "updateUrl": "https://drive.google.com/file/d/1zecFMa97NF9Az3FWvB1u-XRlPb-e7HhJ/view?usp=drive_link"
 }
