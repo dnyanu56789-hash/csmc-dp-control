@@ -1,11 +1,9 @@
 {
   "active": true,
-  "message": "सेवा सुरळीत सुरू आहे.",
-  "messageEn": "Service is running normally.",
-  "minVersion": 1,
+  "message": "सेवा तात्पुरती बंद आहे. कृपया थोड्या वेळाने पुन्हा प्रयत्न करा.",
+  "minVersion": 3,
   "latestVersion": 3,
-  "updateMessage": "नवीन आवृत्ती (v3.0) उपलब्ध आहे. हवे असल्यास नवीन APK डाउनलोड करा.",
-  "updateMessageEn": "A new update (v3.0) is available. You can download the latest APK if you want.",
-  "updateUrl": "https://drive.google.com/file/d/1YEK9e_A8A1BFP-ja_lw1o8wcV6AvuWY1/view?usp=drivesdk",
-  "forceUpdate": false
+  "updateMessage": "नवीन आवृत्ती (v3.0) उपलब्ध आहे! कृपया खालील बटणावर क्लिक करून नवीन ॲप डाउनलोड करा.",
+  "updateUrl": "drive.google.com/file/d/1YEK9e_A8A1BFP-ja_lw1o8wcV6AvuWY1/view?usp=drivesdk",
+  "forceUpdate": true
 }
