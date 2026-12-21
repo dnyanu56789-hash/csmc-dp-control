@@ -1,9 +1,9 @@
 {
-  "active": true,
-  "message": "सेवा तात्पुरती बंद आहे. कृपया थोड्या वेळाने पुन्हा प्रयत्न करा.",
-  "minVersion": 2,
-  "latestVersion": 3,
-  "updateMessage": "नवीन आवृत्ती (v3.0) उपलब्ध आहे! कृपया खालील बटणावर क्लिक करून नवीन ॲप डाउनलोड करा.",
-  "updateUrl": "https://drive.google.com/file/d/1YEK9e_A8A1BFP-ja_lw1o8wcV6AvuWY1/view?usp=drivesdk",
-  "forceUpdate": true
+  "active": false,
+  "message": "सेवा सुरळीत सुरू आहे.",
+  "messageEn": "Service is running normally.",
+  "updateMessage": "",
+  "updateMessageEn": "",
+  "updateUrl": "",
+  "forceUpdate": false
 }
