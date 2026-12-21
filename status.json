@@ -1,9 +1,9 @@
 {
-  "active": false,
-  "message": "सेवा तात्पुरती बंद आहे. कृपया थोड्या वेळाने पुन्हा प्रयत्न करा.",
+  "active": true,
+  "message": "Service is temporarily unavailable. Please try again later.",
   "minVersion": 3,
   "latestVersion": 3,
-  "updateMessage": "नवीन आवृत्ती (v3.0) उपलब्ध आहे! नवीन ॲप डाउनलोड करण्यासाठी खालील बटणावर क्लिक करा.",
+  "updateMessage": "A new update (v3.0) is available! Tap the button below to download the latest app.",
   "updateUrl": "https://drive.google.com/file/d/1LsAnTXghVy5JtMMnh9Up4HXLKWpI5Xjx/view?usp=drivesdk",
   "forceUpdate": true
 }
