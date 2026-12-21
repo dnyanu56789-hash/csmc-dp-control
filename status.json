@@ -1,5 +1,5 @@
 {
-  "active": false,
+  "active": true,
   "message": "App is temporarily unavailable. Please try again later.",
   "minVersion": 2,
   "updateMessage": "New Update Available! Please click the button below to download the latest version of the app.",
