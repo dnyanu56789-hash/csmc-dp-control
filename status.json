@@ -1,5 +1,5 @@
 {
-  "active": false,
+  "active": true,
   "message": "सेवा सुरळीत सुरू आहे.",
   "messageEn": "Service is running normally.",
   "minVersion": 1,
