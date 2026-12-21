@@ -1,7 +1,9 @@
 {
   "active": true,
-  "message": "App is temporarily unavailable. Please try again later.",
-  "minVersion": 2,
-  "updateMessage": "New Update Available! Please click the button below to download the latest version of the app.",
-  "updateUrl": "https://drive.google.com/file/d/1zecFMa97NF9Az3FWvB1u-XRlPb-e7HhJ/view?usp=drive_link"
+  "message": "Service is temporarily unavailable. Please try again later.",
+  "minVersion": 3,
+  "latestVersion": 3,
+  "updateMessage": "A new update (v3.0) is available! Tap the button below to download the latest app.",
+  "updateUrl": "https://drive.google.com/file/d/1LsAnTXghVy5JtMMnh9Up4HXLKWpI5Xjx/view?usp=drivesdk",
+  "forceUpdate": true
 }
