@@ -1,9 +1,7 @@
 {
   "active": true,
-  "messageEn": "Service is running normally.",
-  "minVersion": 4,
-  "latestVersion": 4,
-  "updateMessageEn": "A new update is available. Tap the button below to download the latest APK.",
-  "updateUrl": "https://drive.google.com/file/d/1YEK9e_A8A1BFP-ja_lw1o8wcV6AvuWY1/view?usp=drivesdk",
-  "forceUpdate": false
+  "message": "App is temporarily unavailable. Please try again later.",
+  "minVersion": 2,
+  "updateMessage": "New Update Available! Please click the button below to download the latest version of the app.",
+  "updateUrl": "https://drive.google.com/file/d/1YEK9e_A8A1BFP-ja_lw1o8wcV6AvuWY1/view?usp=drivesdk"
 }
