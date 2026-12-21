@@ -1,7 +1,11 @@
 {
-  "active": true,
-  "message": "App is temporarily unavailable. Please try again later.",
-  "minVersion": 2,
-  "updateMessage": "New Update Available! Please click the button below to download the latest version of the app.",
-  "updateUrl": "https://drive.google.com/file/d/1YEK9e_A8A1BFP-ja_lw1o8wcV6AvuWY1/view?usp=drivesdk"
+  "active": false,
+  "message": "सेवा सुरळीत सुरू आहे.",
+  "messageEn": "The service is running normally.",
+  "minVersion": 3,
+  "latestVersion": 3,
+  "updateMessage": "ॲपची नवीन आवृत्ती उपलब्ध आहे. नवीन APK डाउनलोड करण्यासाठी खालील बटणावर क्लिक करा.",
+  "updateMessageEn": "A new version is available. Tap the button below to download the latest APK.",
+  "updateUrl": "https://drive.google.com/file/d/1YEK9e_A8A1BFP-ja_lw1o8wcV6AvuWY1/view?usp=drivesdk",
+  "forceUpdate": false
 }
