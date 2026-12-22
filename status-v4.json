@@ -1,0 +1,11 @@
+{
+  "active": true,
+  "minVersion": 4,
+  "latestVersion": 4,
+  "forceUpdate": false,
+  "updateUrl": "https://example.com/csmc-dp-v4.apk",
+  "message": "अँप बंद आहे.",
+  "messageEn": "App is closed.",
+  "updateMessage": "नवीन आवृत्ती उपलब्ध आहे. कृपया अद्यतन डाउनलोड करा.",
+  "updateMessageEn": "A new version is available. Please download the update."
+}
