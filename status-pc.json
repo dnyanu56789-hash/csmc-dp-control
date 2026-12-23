@@ -1,0 +1,12 @@
+{
+  "active": false,
+  "maintenance": true,
+  "minVersion": 4,
+  "latestVersion": 4,
+  "forceUpdate": false,
+  "updateUrl": "",
+  "message": "अ‍ॅप बंद आहे. लवकरच पुन्हा सुरू होईल.",
+  "messageEn": "App is currently closed.",
+  "updateMessage": "नवीन डेस्कटॉप आवृत्ती उपलब्ध आहे.",
+  "updateMessageEn": "A new desktop version is available."
+}
