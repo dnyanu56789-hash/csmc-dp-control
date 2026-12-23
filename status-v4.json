@@ -1,11 +1,12 @@
 {
   "active": true,
+  "maintenance": false,
   "minVersion": 4,
   "latestVersion": 4,
   "forceUpdate": false,
-  "updateUrl": "https://example.com/csmc-dp-v4.apk",
-  "message": "अँप बंद आहे.",
-  "messageEn": "App is closed.",
+  "updateUrl": "https://drive.google.com/file/d/1dQSKYjXPORfr016fe0D6YCpIk68_zcOW/view?usp=drive_link",
+  "message": "अ‍ॅप सुरू आहे.",
+  "messageEn": "App is active.",
   "updateMessage": "नवीन आवृत्ती उपलब्ध आहे. कृपया अद्यतन डाउनलोड करा.",
   "updateMessageEn": "A new version is available. Please download the update."
 }
